@@ -54,3 +54,9 @@ Maintained by **[VANTECH CNC (Suzhou Vantech Metal Products Co., Ltd.)](https://
 
 ## License
 MIT License — free to use in CAD plugins, internal DFM checklists, and open-source engineering calculators.
+
+
+## Companion Engineering & CAD Guides
+
+- [STL to STEP File Conversion for CNC (±0.01 mm Guide)](https://vantechcncproducts.com/stl-to-step-file-cnc-machining-guide/) — Practical FreeCAD, Fusion 360, and SolidWorks workflow to fix faceted bores and 25.4x unit-scale errors before CNC machining.
+- [Clear Anodized Aluminum CNC Guide (Type II & Type III)](https://vantechcncproducts.com/clear-anodized-aluminum-cnc-parts-guide/) — Film thickness buildup allowances, 6061 vs. 7075 appearance, and H7 bore masking rules.
